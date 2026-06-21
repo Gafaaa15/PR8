@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Определение IP и геолокации</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Определение IP-адреса и геолокации</h1>
+        
+        <div id="status" class="loading">Получение данных...</div>
+        
+        <div class="info-box">
+            <div class="info-row">
+                <span class="label">IP-адрес:</span>
+                <span id="ip" class="value">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">Страна:</span>
+                <span id="country" class="value">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">Регион:</span>
+                <span id="region" class="value">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">Город:</span>
+                <span id="city" class="value">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">Часовой пояс:</span>
+                <span id="timezone" class="value">-</span>
+            </div>
+            
+            <div class="info-row">
+                <span class="label">Местное время:</span>
+                <span id="localtime" class="value">-</span>
+            </div>
+        </div>
+        
+        <div class="button-box">
+            <button id="update-btn">Обновить данные</button>
+        </div>
+        
+        <div class="footer">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
